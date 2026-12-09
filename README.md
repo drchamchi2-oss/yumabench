@@ -99,6 +99,10 @@ docs/PITCH.md            what it is for and who pays for it
 reports/                 generated report + JSON data
 ```
 
+## Demo
+
+A 70-second walkthrough: <https://youtu.be/q-7UIHhEMY0>
+
 ## Built for the 2026 Bittensor Global Hackathon (Track 2: Developer Tools & Infrastructure)
 
 New code written during the hackathon window (27 Nov 2026 – 12 Jan 2027); no prior

@@ -1,5 +1,7 @@
 # yumabench — pitch
 
+Demo: <https://youtu.be/q-7UIHhEMY0> · Repo: <https://github.com/drchamchi2-oss/yumabench>
+
 ## The problem
 
 Every subnet launch is a bet on an untested economy. A team spends registration TAO,

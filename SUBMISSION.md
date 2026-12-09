@@ -4,7 +4,7 @@
 **Track:** 2 — Developer Tools & Infrastructure
 **Team:** 1 member
 **Repository:** https://github.com/drchamchi2-oss/yumabench
-**Demo video:** (link)
+**Demo video:** https://youtu.be/q-7UIHhEMY0 (unlisted, 1:09, 1080p)
 **New code window:** written 2026-12-09, inside the hackathon window (27 Nov 2026 – 12 Jan 2027)
 
 ## Problem

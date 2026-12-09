@@ -1,0 +1,7 @@
+file '/workspace/work/yumabench/demo/segments/seg_00.mp4'
+file '/workspace/work/yumabench/demo/segments/seg_01.mp4'
+file '/workspace/work/yumabench/demo/segments/seg_02.mp4'
+file '/workspace/work/yumabench/demo/segments/seg_03.mp4'
+file '/workspace/work/yumabench/demo/segments/seg_04.mp4'
+file '/workspace/work/yumabench/demo/segments/seg_05.mp4'
+file '/workspace/work/yumabench/demo/segments/seg_06.mp4'
